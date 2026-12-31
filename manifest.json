@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "ROYAL CHESS — Catur Offline",
+  "short_name": "ROYAL CHESS",
+  "description": "Permainan catur elegan untuk dua pemain, dapat dimainkan secara offline.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#111310",
+  "theme_color": "#111310",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "./icons/royal-chess.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
